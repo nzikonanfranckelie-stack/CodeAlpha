@@ -126,5 +126,5 @@
 #### 1. Cloner le dépôt
 
 ```bash
-git clone https://github.com/VOTRE_USERNAME/monshop-ecommerce.git
-cd monshop-ecommerce
+git clone https://github.com/nzikonanfranckelie-stack/CodeAlpha.git
+cd CodeAlpha
